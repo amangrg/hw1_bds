@@ -1,0 +1,50 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual envs
+.venv/
+venv/
+env/
+ENV/
+.conda/
+.python-version
+*.env
+
+# Packaging / build
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors/IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS metadata (macOS/Windows/WSL)
+.DS_Store
+Thumbs.db
+*:[Zz]one.Identifier
+
+# Logs / temp
+*.log
+*.out
+*.err
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Archives (keep the bundle zip if desired by uncommenting the next line)
+*.zip
+# !hadoop_streaming_newsgroups_pkg.zip
+
+# --- Hadoop Streaming local outputs (downloaded from HDFS) ---
+# If you ever `hdfs dfs -get /out ...`, don't
